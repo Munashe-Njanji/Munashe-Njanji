@@ -57,9 +57,9 @@
   <text class="name" x="230" y="120">Munashe Njanji</text>
   <text class="role" x="232" y="156">Software &amp; Systems Engineer</text>
   <text class="desc" x="232" y="188">SOFTWARE  •  SYSTEMS  •  INFORMATION SECURITY</text>
-  <text class="tag t0" x="232" y="230">Building, operating and securing reliable information systems.</text>
-  <text class="tag t1" x="232" y="230">Backend, databases, infrastructure and security, end to end.</text>
-  <text class="tag t2" x="232" y="230">Secure by design. Data you can trust. Systems you can run.</text>
+  <text class="tag t0" x="232" y="230">Building, operating and securing systems.</text>
+  <text class="tag t1" x="232" y="230">Backend, databases, infrastructure, security.</text>
+  <text class="tag t2" x="232" y="230">Secure by design. Data you can trust.</text>
 
   <g>
     <rect x="786" y="74" width="384" height="176" rx="12" fill="#fbf6ee" stroke="#cdbfa6"/>

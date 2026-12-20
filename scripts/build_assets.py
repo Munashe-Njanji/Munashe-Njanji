@@ -69,9 +69,9 @@ def paper_defs(w: int, h: int, rx: int) -> str:
 def header() -> str:
     w, h = 1200, 300
     taglines = [
-        "Building, operating and securing reliable information systems.",
-        "Backend, databases, infrastructure and security, end to end.",
-        "Secure by design. Data you can trust. Systems you can run.",
+        "Building, operating and securing systems.",
+        "Backend, databases, infrastructure, security.",
+        "Secure by design. Data you can trust.",
     ]
     cycle = 12
     tag_svg = "\n  ".join(
