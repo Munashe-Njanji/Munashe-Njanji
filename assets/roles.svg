@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="484" viewBox="0 0 1000 484" role="img" aria-labelledby="t d">
+  <title id="t">What I do right now</title>
+  <desc id="d">Database Engineer (remote · under nda): I can't say who it's for. I can say what I bring: schema design, migrations, query tuning, access control, and backups you can restore. ICT Support, Level 3 (third line): The escalations that first and second line hand up: servers, networks, identity and the problems nobody else could close. Freelance Engineer (open for projects): Web apps, APIs, data work and security reviews for small teams, schools and growing businesses. Chief Examinations Officer &amp; IT Integration Lead (on site): Cambridge examinations administration, and the systems that tie a whole school together.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbf6ee"/>
+      <stop offset="1" stop-color="#f3ebdd"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#cdbfa6" fill-opacity="0.55"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1000" height="484" rx="18"/></clipPath></defs>
+  <style>
+    .h1 { font: 700 28px Georgia, 'Times New Roman', Times, serif; fill: #14213d; }
+    .sub { font: 400 14px 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; fill: #5c6070; }
+    .rtitle { font: 700 19px Georgia, 'Times New Roman', Times, serif; fill: #14213d; }
+    .rtag { font: 700 11px ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; letter-spacing: 1.4px; fill: #7a1f2b; }
+    .rline { font: 400 14px 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; fill: #3b4a6b; }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="484" fill="url(#paper)"/>
+    <rect width="1000" height="4" fill="#7a1f2b"/>
+  </g>
+  <rect x="0.5" y="0.5" width="999" height="483" rx="18" fill="none" stroke="#cdbfa6"/>
+  <text class="h1" x="40" y="54">What I do right now</text>
+  <text class="sub" x="40" y="78">Four hats, one way of working: careful, documented and secure by default.</text>
+  
+  <g>
+    <circle cx="44" cy="116" r="6" fill="#fbf6ee" stroke="#7a1f2b" stroke-width="2"/>
+    <line x1="44" x2="44" y1="124" y2="200" stroke="#cdbfa6" stroke-width="2" stroke-dasharray="3 5"/>
+    <text class="rtitle" x="64" y="123">Database Engineer</text>
+    <rect x="790.4" y="105" width="169.6" height="24" rx="12" fill="#f1dcd8" stroke="#7a1f2b" stroke-opacity="0.35"/>
+    <text class="rtag" x="875.2" y="121" text-anchor="middle">REMOTE · UNDER NDA</text>
+    <text class="rline" x="64" y="146">I can't say who it's for. I can say what I bring: schema design, migrations, query tuning,</text><text class="rline" x="64" y="166">access control, and backups you can restore.</text>
+  </g>
+  <g>
+    <circle cx="44" cy="208" r="6" fill="#fbf6ee" stroke="#7a1f2b" stroke-width="2"/>
+    <line x1="44" x2="44" y1="216" y2="292" stroke="#cdbfa6" stroke-width="2" stroke-dasharray="3 5"/>
+    <text class="rtitle" x="64" y="215">ICT Support, Level 3</text>
+    <rect x="856.0" y="197" width="104.0" height="24" rx="12" fill="#f1dcd8" stroke="#7a1f2b" stroke-opacity="0.35"/>
+    <text class="rtag" x="908.0" y="213" text-anchor="middle">THIRD LINE</text>
+    <text class="rline" x="64" y="238">The escalations that first and second line hand up: servers, networks, identity and the problems</text><text class="rline" x="64" y="258">nobody else could close.</text>
+  </g>
+  <g>
+    <circle cx="44" cy="300" r="6" fill="#fbf6ee" stroke="#7a1f2b" stroke-width="2"/>
+    <line x1="44" x2="44" y1="308" y2="384" stroke="#cdbfa6" stroke-width="2" stroke-dasharray="3 5"/>
+    <text class="rtitle" x="64" y="307">Freelance Engineer</text>
+    <rect x="798.6" y="289" width="161.39999999999998" height="24" rx="12" fill="#f1dcd8" stroke="#7a1f2b" stroke-opacity="0.35"/>
+    <text class="rtag" x="879.3" y="305" text-anchor="middle">OPEN FOR PROJECTS</text>
+    <text class="rline" x="64" y="330">Web apps, APIs, data work and security reviews for small teams, schools and growing businesses.</text>
+  </g>
+  <g>
+    <circle cx="44" cy="392" r="6" fill="#fbf6ee" stroke="#7a1f2b" stroke-width="2"/>
+    
+    <text class="rtitle" x="64" y="399">Chief Examinations Officer &amp; IT Integration Lead</text>
+    <rect x="880.6" y="381" width="79.39999999999999" height="24" rx="12" fill="#f1dcd8" stroke="#7a1f2b" stroke-opacity="0.35"/>
+    <text class="rtag" x="920.3" y="397" text-anchor="middle">ON SITE</text>
+    <text class="rline" x="64" y="422">Cambridge examinations administration, and the systems that tie a whole school together.</text>
+  </g>
+</svg>

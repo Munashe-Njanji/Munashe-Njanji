@@ -1,0 +1,204 @@
+{
+  "_how_to_use": "Edit this file, then run: python3 scripts/build_assets.py. It redraws everything in assets/. To add a project, copy the template entry under projects, set kind to public (with a link) or local (not pushed yet), and set hidden to false.",
+  "roles": [
+    {
+      "title": "Database Engineer",
+      "tag": "REMOTE · UNDER NDA",
+      "line": "I can't say who it's for. I can say what I bring: schema design, migrations, query tuning, access control, and backups you can restore."
+    },
+    {
+      "title": "ICT Support, Level 3",
+      "tag": "THIRD LINE",
+      "line": "The escalations that first and second line hand up: servers, networks, identity and the problems nobody else could close."
+    },
+    {
+      "title": "Freelance Engineer",
+      "tag": "OPEN FOR PROJECTS",
+      "line": "Web apps, APIs, data work and security reviews for small teams, schools and growing businesses."
+    },
+    {
+      "title": "Chief Examinations Officer & IT Integration Lead",
+      "tag": "ON SITE",
+      "line": "Cambridge examinations administration, and the systems that tie a whole school together."
+    }
+  ],
+  "capabilities": [
+    {
+      "title": "Software engineering",
+      "lines": [
+        "Python: FastAPI, Django, Flask",
+        "TypeScript: React, Next.js",
+        "Go, REST APIs, background jobs",
+        "Logging, metrics and tracing"
+      ]
+    },
+    {
+      "title": "Database engineering",
+      "lines": [
+        "PostgreSQL, MySQL, SQLite",
+        "MongoDB and Redis",
+        "Schema design, migrations, tuning",
+        "Row-level security, backups"
+      ]
+    },
+    {
+      "title": "Data analysis",
+      "lines": [
+        "Python, pandas, NumPy, R, SQL",
+        "Cleaning, modelling, reporting",
+        "scikit-learn, TensorFlow, PyTorch",
+        "OpenCV and computer vision"
+      ]
+    },
+    {
+      "title": "Information security & GRC",
+      "lines": [
+        "ISO/IEC 27001:2022",
+        "ISO/IEC 42001:2023",
+        "Risk registers, SoA, audits",
+        "MFA, Argon2id, least privilege"
+      ]
+    },
+    {
+      "title": "ICT & infrastructure",
+      "lines": [
+        "Level 3 escalations, root causes",
+        "Networks, servers, identity",
+        "Endpoints and school systems",
+        "Docker, Linux, CI/CD"
+      ]
+    },
+    {
+      "title": "Teaching & documentation",
+      "lines": [
+        "Computer Science and STEM",
+        "Cambridge examinations",
+        "Training staff and users",
+        "Docs and runbooks that work"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "slug": "caching-proxy",
+      "kind": "public",
+      "name": "Caching Proxy",
+      "kicker": "HTTP infrastructure",
+      "summary": "An async caching reverse proxy that follows RFC 9111: revalidation, request coalescing, byte-bounded LRU, streaming, Prometheus metrics and tracing. Cache hits about 20 times faster than the origin.",
+      "stack": [
+        "Python",
+        "aiohttp",
+        "mypy strict",
+        "Prometheus"
+      ],
+      "metric": "v3.0.0",
+      "link": "https://github.com/Munashe-Njanji/caching-proxy"
+    },
+    {
+      "slug": "iso27001",
+      "kind": "public",
+      "name": "ISO/IEC 27001 in SimpleRisk",
+      "kicker": "Information security",
+      "summary": "All 93 Annex A controls of ISO/IEC 27001:2022, each traced to a risk, a mitigation and dated evidence, plus a risk register, a Statement of Applicability and a Word and Excel toolkit.",
+      "stack": [
+        "ISO/IEC 27001",
+        "SimpleRisk",
+        "GRC"
+      ],
+      "metric": "93 of 93 controls",
+      "link": "https://github.com/Munashe-Njanji/iso27001-simplerisk-examples"
+    },
+    {
+      "slug": "transfers",
+      "kind": "public",
+      "name": "Transfers Service",
+      "kicker": "Fintech backend",
+      "summary": "A USD transfers service from a graduate engineering take-home: a framework-free domain layer, a unit of work, idempotency keys and a schema that enforces the rules again. 107 tests, PostgreSQL included.",
+      "stack": [
+        "FastAPI",
+        "PostgreSQL",
+        "Docker",
+        "CI"
+      ],
+      "metric": "107 tests",
+      "link": "https://github.com/Munashe-Njanji/wiremit-transfers"
+    },
+    {
+      "slug": "curvature",
+      "kind": "public",
+      "name": "Curvature Explorer",
+      "kicker": "Teaching tool",
+      "summary": "Interactive calculus on an HTML5 canvas: 35 preset functions, tangents, normals, curvature circles, derivatives side by side and up to three functions compared at once.",
+      "stack": [
+        "JavaScript",
+        "Canvas"
+      ],
+      "metric": "35 functions",
+      "link": "https://github.com/Munashe-Njanji/Curvature-Explorer"
+    },
+    {
+      "slug": "jarvos",
+      "kind": "local",
+      "name": "JARVOS",
+      "kicker": "AI engineering",
+      "summary": "An AI platform that treats every model call as something to secure, route and observe. Not a chatbot. More soon.",
+      "stack": [
+        "FastAPI",
+        "pgvector",
+        "OpenTelemetry"
+      ],
+      "metric": "Coming soon"
+    },
+    {
+      "slug": "universe",
+      "kind": "local",
+      "name": "Universe",
+      "kicker": "Professional growth",
+      "summary": "A place to log, evidence and grow professional skills, from students on attachment to working professionals.",
+      "stack": [
+        "FastAPI",
+        "HTMX",
+        "PostgreSQL"
+      ],
+      "metric": "Coming soon"
+    },
+    {
+      "slug": "wall-rush",
+      "kind": "local",
+      "name": "Wall Rush",
+      "kicker": "Multiplayer game",
+      "summary": "A real-time strategy game where every move is a wall. Built to run at the edge.",
+      "stack": [
+        "Cloudflare Workers",
+        "Durable Objects"
+      ],
+      "metric": "Coming soon"
+    },
+    {
+      "slug": "neon-decks",
+      "kind": "local",
+      "name": "NEON DECKS",
+      "kicker": "Mobile audio",
+      "summary": "Two decks, one phone. A DJ app with a mixer, a crossfader and effects.",
+      "stack": [
+        "React Native",
+        "Expo"
+      ],
+      "metric": "Coming soon"
+    },
+    {
+      "slug": "template",
+      "kind": "local",
+      "hidden": true,
+      "name": "Your next project",
+      "kicker": "Template",
+      "summary": "Copy this entry, fill in the name, a one-line kicker, a sentence or two on what it does and the stack, then run the build script.",
+      "stack": [
+        "Stack",
+        "Goes",
+        "Here"
+      ],
+      "metric": "Coming soon"
+    }
+  ]
+}
