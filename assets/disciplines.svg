@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="410" viewBox="0 0 1000 410" role="img" aria-labelledby="t d">
+  <title id="t">What I work on</title>
+  <desc id="d">Software Engineering: Backend systems, APIs, application architecture and testing. Python · FastAPI · Django · Flask · TypeScript · React · Next.js. Database &amp; Infrastructure: Data models, integrity, performance and reliable Linux hosts. PostgreSQL · MySQL · SQLite · Redis · Linux · Docker · CI/CD. Cybersecurity &amp; GRC: Secure design, access control, risk, controls and evidence. ISO/IEC 27001 · ISO/IEC 42001 · SimpleRisk · MFA · least privilege. Data &amp; Analytics: Turning raw data into reports, dashboards and decisions. SQL · Python (pandas, NumPy) · R · Power BI · scikit-learn.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbf6ee"/>
+      <stop offset="1" stop-color="#f3ebdd"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#cdbfa6" fill-opacity="0.55"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1000" height="410" rx="18"/></clipPath></defs>
+  <style>
+    .h1 { font: 700 28px Georgia, 'Times New Roman', Times, serif; fill: #14213d; }
+    .sub { font: 400 14px 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; fill: #5c6070; }
+    .num { font: 700 14px ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; fill: #85600f; }
+    .ct { font: 700 19px Georgia, 'Times New Roman', Times, serif; fill: #14213d; }
+    .cl { font: 400 14px 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; fill: #3b4a6b; }
+    .tech { font: 600 11.5px ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; fill: #7a1f2b; }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="410" fill="url(#paper)"/>
+    <rect width="1000" height="4" fill="#7a1f2b"/>
+  </g>
+  <rect x="0.5" y="0.5" width="999" height="409" rx="18" fill="none" stroke="#cdbfa6"/>
+  <text class="h1" x="40" y="54">What I work on</text>
+  <text class="sub" x="40" y="78">One thread through all of it: building, operating and securing reliable information systems.</text>
+  
+  <g>
+    <rect x="40.0" y="96" width="451.0" height="128" rx="14" fill="#fbf6ee" stroke="#cdbfa6"/>
+    <rect x="40.0" y="114" width="4" height="92" rx="2" fill="#7a1f2b"/>
+    <text class="num" x="64.0" y="134">01</text>
+    <text class="ct" x="96.0" y="134">Software Engineering</text>
+    <text class="cl" x="64.0" y="166">Backend systems, APIs, application architecture and testing.</text>
+    <text class="tech" x="64.0" y="198">Python · FastAPI · Django · Flask · TypeScript · React · Next.js</text>
+  </g>
+  <g>
+    <rect x="509.0" y="96" width="451.0" height="128" rx="14" fill="#fbf6ee" stroke="#cdbfa6"/>
+    <rect x="509.0" y="114" width="4" height="92" rx="2" fill="#b8892b"/>
+    <text class="num" x="533.0" y="134">02</text>
+    <text class="ct" x="565.0" y="134">Database &amp; Infrastructure</text>
+    <text class="cl" x="533.0" y="166">Data models, integrity, performance and reliable Linux hosts.</text>
+    <text class="tech" x="533.0" y="198">PostgreSQL · MySQL · SQLite · Redis · Linux · Docker · CI/CD</text>
+  </g>
+  <g>
+    <rect x="40.0" y="242" width="451.0" height="128" rx="14" fill="#fbf6ee" stroke="#cdbfa6"/>
+    <rect x="40.0" y="260" width="4" height="92" rx="2" fill="#14213d"/>
+    <text class="num" x="64.0" y="280">03</text>
+    <text class="ct" x="96.0" y="280">Cybersecurity &amp; GRC</text>
+    <text class="cl" x="64.0" y="312">Secure design, access control, risk, controls and evidence.</text>
+    <text class="tech" x="64.0" y="344">ISO/IEC 27001 · ISO/IEC 42001 · SimpleRisk · MFA · least privilege</text>
+  </g>
+  <g>
+    <rect x="509.0" y="242" width="451.0" height="128" rx="14" fill="#fbf6ee" stroke="#cdbfa6"/>
+    <rect x="509.0" y="260" width="4" height="92" rx="2" fill="#85600f"/>
+    <text class="num" x="533.0" y="280">04</text>
+    <text class="ct" x="565.0" y="280">Data &amp; Analytics</text>
+    <text class="cl" x="533.0" y="312">Turning raw data into reports, dashboards and decisions.</text>
+    <text class="tech" x="533.0" y="344">SQL · Python (pandas, NumPy) · R · Power BI · scikit-learn</text>
+  </g>
+</svg>

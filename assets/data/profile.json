@@ -1,90 +1,12 @@
 {
-  "_how_to_use": "Edit this file, then run: python3 scripts/build_assets.py. It redraws everything in assets/. To add a project, copy the template entry under projects, set kind to public (with a link) or local (not pushed yet), and set hidden to false.",
-  "roles": [
-    {
-      "title": "Database Engineer",
-      "tag": "REMOTE · UNDER NDA",
-      "line": "I can't say who it's for. I can say what I bring: schema design, migrations, query tuning, access control, and backups you can restore."
-    },
-    {
-      "title": "ICT Support, Level 3",
-      "tag": "THIRD LINE",
-      "line": "The escalations that first and second line hand up: servers, networks, identity and the problems nobody else could close."
-    },
-    {
-      "title": "Freelance Engineer",
-      "tag": "OPEN FOR PROJECTS",
-      "line": "Web apps, APIs, data work and security reviews for small teams, schools and growing businesses."
-    },
-    {
-      "title": "Chief Examinations Officer & IT Integration Lead",
-      "tag": "ON SITE",
-      "line": "Cambridge examinations administration, and the systems that tie a whole school together."
-    }
-  ],
-  "capabilities": [
-    {
-      "title": "Software engineering",
-      "lines": [
-        "Python: FastAPI, Django, Flask",
-        "TypeScript: React, Next.js",
-        "Go, REST APIs, background jobs",
-        "Logging, metrics and tracing"
-      ]
-    },
-    {
-      "title": "Database engineering",
-      "lines": [
-        "PostgreSQL, MySQL, SQLite",
-        "MongoDB and Redis",
-        "Schema design, migrations, tuning",
-        "Row-level security, backups"
-      ]
-    },
-    {
-      "title": "Data analysis",
-      "lines": [
-        "Python, pandas, NumPy, R, SQL",
-        "Cleaning, modelling, reporting",
-        "scikit-learn, TensorFlow, PyTorch",
-        "OpenCV and computer vision"
-      ]
-    },
-    {
-      "title": "Information security & GRC",
-      "lines": [
-        "ISO/IEC 27001:2022",
-        "ISO/IEC 42001:2023",
-        "Risk registers, SoA, audits",
-        "MFA, Argon2id, least privilege"
-      ]
-    },
-    {
-      "title": "ICT & infrastructure",
-      "lines": [
-        "Level 3 escalations, root causes",
-        "Networks, servers, identity",
-        "Endpoints and school systems",
-        "Docker, Linux, CI/CD"
-      ]
-    },
-    {
-      "title": "Teaching & documentation",
-      "lines": [
-        "Computer Science and STEM",
-        "Cambridge examinations",
-        "Training staff and users",
-        "Docs and runbooks that work"
-      ]
-    }
-  ],
+  "_how_to_use": "Edit this file, then run: python3 scripts/build_assets.py. It redraws everything in assets/. To add a project, copy the template entry under projects, set kind to public (with a link) or local (in development), and set hidden to false.",
   "projects": [
     {
       "slug": "caching-proxy",
       "kind": "public",
       "name": "Caching Proxy",
       "kicker": "HTTP infrastructure",
-      "summary": "An async caching reverse proxy that follows RFC 9111: revalidation, request coalescing, byte-bounded LRU, streaming, Prometheus metrics and tracing. Cache hits about 20 times faster than the origin.",
+      "summary": "An async caching reverse proxy that follows RFC 9111: revalidation, request coalescing, bounded memory, streaming and tracing. Cache hits: 2.4 ms against 52 ms at the origin, local benchmark.",
       "stack": [
         "Python",
         "aiohttp",
@@ -98,36 +20,21 @@
       "slug": "iso27001",
       "kind": "public",
       "name": "ISO/IEC 27001 in SimpleRisk",
-      "kicker": "Information security",
-      "summary": "All 93 Annex A controls of ISO/IEC 27001:2022, each traced to a risk, a mitigation and dated evidence, plus a risk register, a Statement of Applicability and a Word and Excel toolkit.",
+      "kicker": "Security GRC",
+      "summary": "A GRC exercise for a fictional school: all 93 Annex A controls of ISO/IEC 27001:2022 mapped to risks, mitigations, tests and evidence in SimpleRisk, with a risk register, SoA and toolkit.",
       "stack": [
         "ISO/IEC 27001",
         "SimpleRisk",
         "GRC"
       ],
-      "metric": "93 of 93 controls",
+      "metric": "93 controls mapped",
       "link": "https://github.com/Munashe-Njanji/iso27001-simplerisk-examples"
-    },
-    {
-      "slug": "transfers",
-      "kind": "public",
-      "name": "Transfers Service",
-      "kicker": "Fintech backend",
-      "summary": "A USD transfers service from a graduate engineering take-home: a framework-free domain layer, a unit of work, idempotency keys and a schema that enforces the rules again. 107 tests, PostgreSQL included.",
-      "stack": [
-        "FastAPI",
-        "PostgreSQL",
-        "Docker",
-        "CI"
-      ],
-      "metric": "107 tests",
-      "link": "https://github.com/Munashe-Njanji/wiremit-transfers"
     },
     {
       "slug": "curvature",
       "kind": "public",
       "name": "Curvature Explorer",
-      "kicker": "Teaching tool",
+      "kicker": "Interactive computing",
       "summary": "Interactive calculus on an HTML5 canvas: 35 preset functions, tangents, normals, curvature circles, derivatives side by side and up to three functions compared at once.",
       "stack": [
         "JavaScript",
@@ -147,7 +54,7 @@
         "pgvector",
         "OpenTelemetry"
       ],
-      "metric": "Coming soon"
+      "metric": "Soon on GitHub"
     },
     {
       "slug": "universe",
@@ -160,7 +67,7 @@
         "HTMX",
         "PostgreSQL"
       ],
-      "metric": "Coming soon"
+      "metric": "Soon on GitHub"
     },
     {
       "slug": "wall-rush",
@@ -172,7 +79,8 @@
         "Cloudflare Workers",
         "Durable Objects"
       ],
-      "metric": "Coming soon"
+      "metric": "Soon on GitHub",
+      "hidden": true
     },
     {
       "slug": "neon-decks",
@@ -184,7 +92,8 @@
         "React Native",
         "Expo"
       ],
-      "metric": "Coming soon"
+      "metric": "Soon on GitHub",
+      "hidden": true
     },
     {
       "slug": "template",
@@ -198,7 +107,29 @@
         "Goes",
         "Here"
       ],
-      "metric": "Coming soon"
+      "metric": "Soon on GitHub"
+    }
+  ],
+  "disciplines": [
+    {
+      "title": "Software Engineering",
+      "line": "Backend systems, APIs, application architecture and testing.",
+      "tech": "Python · FastAPI · Django · Flask · TypeScript · React · Next.js"
+    },
+    {
+      "title": "Database & Infrastructure",
+      "line": "Data models, integrity, performance and reliable Linux hosts.",
+      "tech": "PostgreSQL · MySQL · SQLite · Redis · Linux · Docker · CI/CD"
+    },
+    {
+      "title": "Cybersecurity & GRC",
+      "line": "Secure design, access control, risk, controls and evidence.",
+      "tech": "ISO/IEC 27001 · ISO/IEC 42001 · SimpleRisk · MFA · least privilege"
+    },
+    {
+      "title": "Data & Analytics",
+      "line": "Turning raw data into reports, dashboards and decisions.",
+      "tech": "SQL · Python (pandas, NumPy) · R · Power BI · scikit-learn"
     }
   ]
 }

@@ -24,7 +24,7 @@
   <rect x="0.5" y="0.5" width="439" height="235" rx="16" fill="none" stroke="#cdbfa6"/>
   <circle cx="34" cy="37" r="4" fill="#14213d"/>
   <text class="kind" x="44" y="41">PUBLIC</text>
-  <text class="kicker" x="102.4" y="41">· TEACHING TOOL</text>
+  <text class="kicker" x="102.4" y="41">· INTERACTIVE COMPUTING</text>
   <text class="metric" x="414" y="41" text-anchor="end">35 functions</text>
   <text class="title" x="28" y="76">Curvature Explorer</text>
   <text class="arrow" x="414" y="74" text-anchor="end">↗</text>

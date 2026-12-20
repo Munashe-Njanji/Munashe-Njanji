@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
   <title id="title">Munashe Njanji</title>
-  <desc id="desc">Software, systems and information security. Database engineer, ICT support and freelance engineer in Masvingo, Zimbabwe.</desc>
+  <desc id="desc">Software and systems engineer: backend, databases, infrastructure and information security. Masvingo, Zimbabwe.</desc>
   <defs>
     <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#fbf6ee"/>
@@ -21,6 +21,7 @@
   </defs>
   <style>
     .name { font: 700 56px Georgia, 'Times New Roman', Times, serif; fill: #14213d; letter-spacing: 0.5px; }
+    .role { font: 600 22px 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; fill: #3b4a6b; }
     .desc { font: 700 14px ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; fill: #7a1f2b; letter-spacing: 3px; }
     .tag { font: 400 19px 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; fill: #3b4a6b; opacity: 0; }
     .mono { font: 700 40px Georgia, 'Times New Roman', Times, serif; fill: #7a1f2b; }
@@ -53,20 +54,21 @@
   <circle cx="130" cy="150" r="55" fill="none" stroke="#7a1f2b" stroke-opacity="0.3"/>
   <text class="mono" x="130" y="164" text-anchor="middle">MN</text>
 
-  <text class="name" x="230" y="138">Munashe Njanji</text>
-  <text class="desc" x="232" y="178">SOFTWARE  •  SYSTEMS  •  INFORMATION SECURITY</text>
-  <text class="tag t0" x="232" y="222">Software, databases and security that hold up.</text>
-  <text class="tag t1" x="232" y="222">Remote database engineering, under NDA.</text>
-  <text class="tag t2" x="232" y="222">ISO/IEC 27001 and 42001, worked control by control.</text>
+  <text class="name" x="230" y="120">Munashe Njanji</text>
+  <text class="role" x="232" y="156">Software &amp; Systems Engineer</text>
+  <text class="desc" x="232" y="188">SOFTWARE  •  SYSTEMS  •  INFORMATION SECURITY</text>
+  <text class="tag t0" x="232" y="230">Building, operating and securing reliable information systems.</text>
+  <text class="tag t1" x="232" y="230">Backend, databases, infrastructure and security, end to end.</text>
+  <text class="tag t2" x="232" y="230">Secure by design. Data you can trust. Systems you can run.</text>
 
   <g>
     <rect x="786" y="74" width="384" height="176" rx="12" fill="#fbf6ee" stroke="#cdbfa6"/>
     <circle cx="806" cy="94" r="5" fill="#7a1f2b"/><circle cx="824" cy="94" r="5" fill="#b8892b"/><circle cx="842" cy="94" r="5" fill="#cdbfa6"/>
     <text class="term prompt" x="806" y="126">$ whoami</text>
-    <text class="term out" x="806" y="148">engineer · databases · security</text>
-    <text class="term prompt" x="806" y="170">$ roles --now</text>
-    <text class="term out" x="806" y="192">db engineer (remote) · ict l3 · freelance</text>
+    <text class="term out" x="806" y="148">software &amp; systems engineer</text>
+    <text class="term prompt" x="806" y="170">$ focus</text>
+    <text class="term out" x="806" y="192">backend · databases · security · data</text>
     <text class="term prompt" x="806" y="214">$ git status</text>
-    <text class="term gold" x="806" y="236">4 projects not pushed yet <tspan class="cursor">▍</tspan></text>
+    <text class="term gold" x="806" y="236">more in development <tspan class="cursor">▍</tspan></text>
   </g>
 </svg>
