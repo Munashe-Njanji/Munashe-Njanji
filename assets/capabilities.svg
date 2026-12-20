@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="780" viewBox="0 0 1000 780" role="img" aria-labelledby="title desc">
+  <title id="title">Munashe Njanji — Software Engineering, Cybersecurity and Systems</title>
+  <desc id="desc">A professional capabilities map showing six connected areas: software and API engineering; database and data engineering; cybersecurity and application security; information security governance, risk and compliance; infrastructure, cloud and delivery; and data analytics and intelligent systems. A lower section describes cross-cutting practices in automation, testing, dependency management, observability and the engineering lifecycle. Technology names are selective examples, not a complete inventory.</desc>
+
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbf7f0"/>
+      <stop offset="1" stop-color="#f0e7d8"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7a1f2b"/>
+      <stop offset="1" stop-color="#a56b35"/>
+    </linearGradient>
+    <pattern id="grain" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.8" fill="#cdbfa6" fill-opacity="0.42"/>
+    </pattern>
+    <clipPath id="frame"><rect x="0" y="0" width="1000" height="780" rx="20"/></clipPath>
+  </defs>
+
+  <style>
+    .eyebrow { font: 700 10px 'Segoe UI', Arial, sans-serif; letter-spacing: 2.1px; fill: #85600f; }
+    .headline { font: 700 29px Georgia, 'Times New Roman', serif; fill: #14213d; }
+    .intro { font: 400 13px 'Segoe UI', Arial, sans-serif; fill: #5c6070; }
+    .section { font: 700 17px Georgia, 'Times New Roman', serif; fill: #14213d; }
+    .number { font: 700 11px 'SFMono-Regular', Consolas, monospace; fill: #85600f; letter-spacing: 1px; }
+    .body { font: 400 12.5px 'Segoe UI', Arial, sans-serif; fill: #3b4a6b; }
+    .tags { font: 600 10.8px 'SFMono-Regular', Consolas, monospace; fill: #7a1f2b; }
+    .muted { font: 400 10.5px 'Segoe UI', Arial, sans-serif; fill: #77717a; }
+    .bandhead { font: 700 13px Georgia, 'Times New Roman', serif; fill: #14213d; }
+    .bandbody { font: 400 11.5px 'Segoe UI', Arial, sans-serif; fill: #3b4a6b; }
+    .bandtags { font: 600 10.2px 'SFMono-Regular', Consolas, monospace; fill: #7a1f2b; }
+    .step { font: 700 10px 'Segoe UI', Arial, sans-serif; letter-spacing: .4px; fill: #14213d; }
+    .foot { font: 400 10px 'Segoe UI', Arial, sans-serif; fill: #77717a; }
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="780" fill="url(#paper)"/>
+    <rect width="1000" height="780" fill="url(#grain)" opacity="0.42"/>
+    <rect width="1000" height="5" fill="url(#ink)"/>
+  </g>
+  <rect x="0.6" y="0.6" width="998.8" height="778.8" rx="19.5" fill="none" stroke="#cdbfa6"/>
+
+  <!-- Header -->
+  <text class="eyebrow" x="40" y="36">MUNASHE NJANJI  /  ENGINEERING PRACTICE</text>
+  <text class="headline" x="40" y="73">Build thoughtfully. Secure deliberately. Operate reliably.</text>
+  <text class="intro" x="40" y="99">Software, security, data and infrastructure — connected by sound engineering practice.</text>
+  <line x1="40" y1="115" x2="960" y2="115" stroke="#cdbfa6" stroke-width="1"/>
+
+  <!-- 01 Software and API Engineering -->
+  <g>
+    <rect x="40" y="134" width="451" height="116" rx="13" fill="#fcf9f3" stroke="#d4c7b2"/>
+    <rect x="40" y="151" width="4" height="82" rx="2" fill="#7a1f2b"/>
+    <text class="number" x="62" y="159">01</text>
+    <text class="section" x="91" y="160">Software &amp; API Engineering</text>
+    <text class="body" x="62" y="184">Designing backend services, applications and integrations</text>
+    <text class="body" x="62" y="201">around clear API contracts, sound architecture and maintainable code.</text>
+    <text class="tags" x="62" y="229">Python · FastAPI · Django · Go · TypeScript · React</text>
+  </g>
+
+  <!-- 02 Database and Data Engineering -->
+  <g>
+    <rect x="509" y="134" width="451" height="116" rx="13" fill="#fcf9f3" stroke="#d4c7b2"/>
+    <rect x="509" y="151" width="4" height="82" rx="2" fill="#b8892b"/>
+    <text class="number" x="531" y="159">02</text>
+    <text class="section" x="560" y="160">Database &amp; Data Engineering</text>
+    <text class="body" x="531" y="184">Modelling data, protecting integrity and improving</text>
+    <text class="body" x="531" y="201">performance, consistency and recoverability.</text>
+    <text class="tags" x="531" y="229">PostgreSQL · MySQL · SQL · Redis · Transactions · Migrations</text>
+  </g>
+
+  <!-- 03 Cybersecurity -->
+  <g>
+    <rect x="40" y="264" width="451" height="116" rx="13" fill="#fcf9f3" stroke="#d4c7b2"/>
+    <rect x="40" y="281" width="4" height="82" rx="2" fill="#14213d"/>
+    <text class="number" x="62" y="289">03</text>
+    <text class="section" x="91" y="290">Cybersecurity &amp; Application Security</text>
+    <text class="body" x="62" y="314">Assessing attack surfaces, testing applications and</text>
+    <text class="body" x="62" y="331">managing vulnerabilities through verified remediation.</text>
+    <text class="tags" x="62" y="359">Kali Linux · OWASP ZAP · DefectDojo · Secure development</text>
+  </g>
+
+  <!-- 04 GRC -->
+  <g>
+    <rect x="509" y="264" width="451" height="116" rx="13" fill="#fcf9f3" stroke="#d4c7b2"/>
+    <rect x="509" y="281" width="4" height="82" rx="2" fill="#7a1f2b"/>
+    <text class="number" x="531" y="289">04</text>
+    <text class="section" x="560" y="290">Information Security GRC &amp; Assurance</text>
+    <text class="body" x="531" y="314">Connecting organisational risk to controls, policies,</text>
+    <text class="body" x="531" y="331">evidence, audit activity and continual improvement.</text>
+    <text class="tags" x="531" y="359">ISO/IEC 27001 · ISO/IEC 42001 · SimpleRisk</text>
+  </g>
+
+  <!-- 05 Infrastructure -->
+  <g>
+    <rect x="40" y="394" width="451" height="116" rx="13" fill="#fcf9f3" stroke="#d4c7b2"/>
+    <rect x="40" y="411" width="4" height="82" rx="2" fill="#85600f"/>
+    <text class="number" x="62" y="419">05</text>
+    <text class="section" x="91" y="420">Infrastructure, Cloud &amp; Delivery</text>
+    <text class="body" x="62" y="444">Operating Linux services and delivering workloads</text>
+    <text class="body" x="62" y="461">through repeatable deployment and infrastructure practices.</text>
+    <text class="tags" x="62" y="484">Ubuntu Server · Apache / NGINX · Docker · Compose</text>
+    <text class="tags" x="62" y="499">AWS · GCP · Terraform · Kubernetes / Helm · GitHub Actions</text>
+  </g>
+
+  <!-- 06 Analytics and Intelligent Systems -->
+  <g>
+    <rect x="509" y="394" width="451" height="116" rx="13" fill="#fcf9f3" stroke="#d4c7b2"/>
+    <rect x="509" y="411" width="4" height="82" rx="2" fill="#14213d"/>
+    <text class="number" x="531" y="419">06</text>
+    <text class="section" x="560" y="420">Data, Analytics &amp; Intelligent Systems</text>
+    <text class="body" x="531" y="444">Turning data into analysis and insight; developing</text>
+    <text class="body" x="531" y="461">machine-learning, computer-vision and AI-enabled workflows.</text>
+    <text class="tags" x="531" y="484">Jupyter · RStudio · Positron · Power BI · Looker Studio</text>
+    <text class="tags" x="531" y="499">Python · PyTorch · MONAI · OpenCV</text>
+  </g>
+
+  <!-- Cross-cutting practices -->
+  <g>
+    <rect x="40" y="526" width="920" height="142" rx="14" fill="#f7f0e5" stroke="#cdbfa6"/>
+    <text class="eyebrow" x="62" y="550">CROSS-CUTTING ENGINEERING PRACTICES</text>
+
+    <line x1="350" y1="565" x2="350" y2="645" stroke="#d4c7b2"/>
+    <line x1="655" y1="565" x2="655" y2="645" stroke="#d4c7b2"/>
+
+    <text class="bandhead" x="62" y="580">Integration &amp; automation</text>
+    <text class="bandbody" x="62" y="601">API integrations, webhooks, workflow</text>
+    <text class="bandbody" x="62" y="617">automation and asynchronous jobs.</text>
+    <text class="bandtags" x="62" y="642">Celery · n8n · Zapier</text>
+
+    <text class="bandhead" x="373" y="580">Quality &amp; delivery</text>
+    <text class="bandbody" x="373" y="601">Automated tests, browser checks,</text>
+    <text class="bandbody" x="373" y="617">dependency hygiene and CI/CD.</text>
+    <text class="bandtags" x="373" y="642">pytest · Hypothesis · Playwright · Dependabot</text>
+
+    <text class="bandhead" x="678" y="580">Observability &amp; operations</text>
+    <text class="bandbody" x="678" y="601">Correlated logs, service metrics,</text>
+    <text class="bandbody" x="678" y="617">distributed traces and investigation.</text>
+    <text class="bandtags" x="678" y="642" textLength="268" lengthAdjust="spacingAndGlyphs">OpenTelemetry · Prometheus · ELK · OpenObserve · Jaeger</text>
+  </g>
+
+  <!-- Working method -->
+  <text class="eyebrow" x="40" y="701">HOW I APPROACH ENGINEERING</text>
+  <g transform="translate(40 716)">
+    <rect x="0" y="0" width="146" height="29" rx="14.5" fill="#eee2d2" stroke="#d4c7b2"/>
+    <text class="step" x="73" y="19" text-anchor="middle">Understand context</text>
+    <path d="M151 14.5h16m-5 -4 5 4-5 4" fill="none" stroke="#a18d73" stroke-width="1.2"/>
+
+    <rect x="174" y="0" width="137" height="29" rx="14.5" fill="#eee2d2" stroke="#d4c7b2"/>
+    <text class="step" x="242.5" y="19" text-anchor="middle">Design securely</text>
+    <path d="M316 14.5h16m-5 -4 5 4-5 4" fill="none" stroke="#a18d73" stroke-width="1.2"/>
+
+    <rect x="339" y="0" width="133" height="29" rx="14.5" fill="#eee2d2" stroke="#d4c7b2"/>
+    <text class="step" x="405.5" y="19" text-anchor="middle">Build &amp; integrate</text>
+    <path d="M477 14.5h16m-5 -4 5 4-5 4" fill="none" stroke="#a18d73" stroke-width="1.2"/>
+
+    <rect x="500" y="0" width="112" height="29" rx="14.5" fill="#eee2d2" stroke="#d4c7b2"/>
+    <text class="step" x="556" y="19" text-anchor="middle">Test &amp; verify</text>
+    <path d="M617 14.5h16m-5 -4 5 4-5 4" fill="none" stroke="#a18d73" stroke-width="1.2"/>
+
+    <rect x="639" y="0" width="137" height="29" rx="14.5" fill="#eee2d2" stroke="#d4c7b2"/>
+    <text class="step" x="707.5" y="19" text-anchor="middle">Deploy &amp; observe</text>
+    <path d="M781 14.5h16m-5 -4 5 4-5 4" fill="none" stroke="#a18d73" stroke-width="1.2"/>
+
+    <rect x="800" y="0" width="120" height="29" rx="14.5" fill="#f1dcd8" stroke="#7a1f2b" stroke-opacity="0.45"/>
+    <text x="860" y="19" text-anchor="middle" style="font:700 10px 'Segoe UI',Arial,sans-serif;letter-spacing:.3px;fill:#7a1f2b">Document &amp; improve</text>
+  </g>
+
+  <text class="foot" x="40" y="766">Selected technologies illustrate the environments and practices I work across; they are not a complete tool inventory.</text>
+  <text class="foot" x="960" y="766" text-anchor="end">Software · Security · Systems</text>
+</svg>

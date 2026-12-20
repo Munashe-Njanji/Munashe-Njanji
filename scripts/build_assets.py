@@ -4,7 +4,8 @@
 Reads assets/data/profile.json and writes:
   assets/header.svg        the banner at the top
   assets/divider.svg       the thin rule between sections
-  assets/disciplines.svg   what I work on
+  (assets/capabilities.svg is hand-made: edit it directly.
+   disciplines() is kept but no longer used by the README.)
   assets/cards/*.svg       one card per project (hidden entries are skipped)
 
 Standard library only. Run from anywhere:  python3 scripts/build_assets.py
@@ -298,7 +299,6 @@ def main() -> None:
     data = json.loads((ASSETS / "data" / "profile.json").read_text(encoding="utf-8"))
     write(ASSETS / "header.svg", header())
     write(ASSETS / "divider.svg", divider())
-    write(ASSETS / "disciplines.svg", disciplines(data["disciplines"]))
     for p in data["projects"]:
         if not p.get("hidden"):
             write(ASSETS / "cards" / f"{p['slug']}.svg", card(p))

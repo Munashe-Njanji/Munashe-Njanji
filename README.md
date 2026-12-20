@@ -20,7 +20,7 @@ My work spans remote database engineering, third-line ICT operations, independen
 I hold a BSc (Hons) in Computer Science from the National University of Science and Technology (NUST), 2024.
 
 <p align="center">
-  <img src="assets/disciplines.svg" alt="What I work on: software engineering, database and infrastructure, cybersecurity and GRC, data and analytics" width="100%">
+  <img src="assets/capabilities.svg" alt="Engineering practice. Six areas: software and API engineering; database and data engineering; cybersecurity and application security; information security GRC and assurance; infrastructure, cloud and delivery; data, analytics and intelligent systems. Cross-cutting practices in integration and automation, quality and delivery, and observability, plus a six-step approach from understanding context to documenting and improving." width="100%">
 </p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
@@ -90,9 +90,11 @@ Being built right now and not on GitHub yet.
 | **Software** | Python, FastAPI, Django, Flask, JavaScript, TypeScript, React, Next.js |
 | **Data** | PostgreSQL, MySQL, SQLite, Redis, SQL, pandas, NumPy, R, Power BI |
 | **Infrastructure and operations** | Linux, Docker, Bash, Git, GitHub Actions, Prometheus, OpenTelemetry |
+| **Security testing** | Kali Linux, OWASP ZAP, DefectDojo, secure development practices |
+| **Cloud and delivery** | Ubuntu Server, Apache, NGINX, Docker Compose, AWS, GCP, Terraform, Kubernetes, Helm |
 | **Security practice** | Access-control design, password hashing, CSRF protection, least privilege, row-level security, risk management, control evidence |
 | **Frameworks and standards** | ISO/IEC 27001:2022 and ISO/IEC 42001:2023, applied in portfolio work (not certifications) |
-| **Also worked with** | Go, Flutter, MongoDB, scikit-learn, TensorFlow, PyTorch, OpenCV, Cloudflare, Vercel |
+| **Also worked with** | Go, Flutter, MongoDB, scikit-learn, TensorFlow, PyTorch, MONAI, OpenCV, Looker Studio, Celery, n8n, Cloudflare, Vercel |
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,fastapi,django,postgres,redis,linux,docker,githubactions,ts,react&theme=light" alt="Python, FastAPI, Django, PostgreSQL, Redis, Linux, Docker, GitHub Actions, TypeScript, React">
