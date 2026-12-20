@@ -1,115 +1,5 @@
 {
-  "_how_to_use": "Edit this file, then run: python3 scripts/build_assets.py. It redraws everything in assets/. To add a project, copy the template entry under projects, set kind to public (with a link) or local (in development), and set hidden to false.",
-  "projects": [
-    {
-      "slug": "caching-proxy",
-      "kind": "public",
-      "name": "Caching Proxy",
-      "kicker": "HTTP infrastructure",
-      "summary": "An async caching reverse proxy that follows RFC 9111: revalidation, request coalescing, bounded memory, streaming and tracing. Cache hits: 2.4 ms against 52 ms at the origin, local benchmark.",
-      "stack": [
-        "Python",
-        "aiohttp",
-        "mypy strict",
-        "Prometheus"
-      ],
-      "metric": "v3.0.0",
-      "link": "https://github.com/Munashe-Njanji/caching-proxy"
-    },
-    {
-      "slug": "iso27001",
-      "kind": "public",
-      "name": "ISO/IEC 27001 in SimpleRisk",
-      "kicker": "Security GRC",
-      "summary": "A GRC exercise for a fictional school: all 93 Annex A controls of ISO/IEC 27001:2022 mapped to risks, mitigations, tests and evidence in SimpleRisk, with a risk register, SoA and toolkit.",
-      "stack": [
-        "ISO/IEC 27001",
-        "SimpleRisk",
-        "GRC"
-      ],
-      "metric": "93 controls mapped",
-      "link": "https://github.com/Munashe-Njanji/iso27001-simplerisk-examples"
-    },
-    {
-      "slug": "curvature",
-      "kind": "public",
-      "name": "Curvature Explorer",
-      "kicker": "Interactive computing",
-      "summary": "Interactive calculus on an HTML5 canvas: 35 preset functions, tangents, normals, curvature circles, derivatives side by side and up to three functions compared at once.",
-      "stack": [
-        "JavaScript",
-        "Canvas"
-      ],
-      "metric": "35 functions",
-      "link": "https://github.com/Munashe-Njanji/Curvature-Explorer"
-    },
-    {
-      "slug": "jarvos",
-      "kind": "local",
-      "name": "JARVOS",
-      "kicker": "AI engineering",
-      "summary": "An AI platform that treats every model call as something to secure, route and observe. Not a chatbot. More soon.",
-      "stack": [
-        "FastAPI",
-        "pgvector",
-        "OpenTelemetry"
-      ],
-      "metric": "Soon on GitHub"
-    },
-    {
-      "slug": "universe",
-      "kind": "local",
-      "name": "Universe",
-      "kicker": "Professional growth",
-      "summary": "A place to log, evidence and grow professional skills, from students on attachment to working professionals.",
-      "stack": [
-        "FastAPI",
-        "HTMX",
-        "PostgreSQL"
-      ],
-      "metric": "Soon on GitHub"
-    },
-    {
-      "slug": "wall-rush",
-      "kind": "local",
-      "name": "Wall Rush",
-      "kicker": "Multiplayer game",
-      "summary": "A real-time strategy game where every move is a wall. Built to run at the edge.",
-      "stack": [
-        "Cloudflare Workers",
-        "Durable Objects"
-      ],
-      "metric": "Soon on GitHub",
-      "hidden": true
-    },
-    {
-      "slug": "neon-decks",
-      "kind": "local",
-      "name": "NEON DECKS",
-      "kicker": "Mobile audio",
-      "summary": "Two decks, one phone. A DJ app with a mixer, a crossfader and effects.",
-      "stack": [
-        "React Native",
-        "Expo"
-      ],
-      "metric": "Soon on GitHub",
-      "hidden": true
-    },
-    {
-      "slug": "template",
-      "kind": "local",
-      "hidden": true,
-      "name": "Your next project",
-      "kicker": "Template",
-      "summary": "Copy this entry, fill in the name, a one-line kicker, a sentence or two on what it does and the stack, then run the build script.",
-      "stack": [
-        "Stack",
-        "Goes",
-        "Here"
-      ],
-      "metric": "Soon on GitHub"
-    }
-  ],
+  "_how_to_use": "Edit this file, then run: python3 scripts/build_assets.py. It redraws the header, divider, the featured project panels (assets/projects/) and the in-development panel. assets/capabilities.svg is hand-made: edit it directly. To feature another public project, copy an entry under featured. To add a local project, copy an entry under in_development.",
   "disciplines": [
     {
       "title": "Software Engineering",
@@ -130,6 +20,143 @@
       "title": "Data & Analytics",
       "line": "Turning raw data into reports, dashboards and decisions.",
       "tech": "SQL · Python (pandas, NumPy) · R · Power BI · scikit-learn"
+    }
+  ],
+  "featured": [
+    {
+      "slug": "caching-proxy",
+      "name": "Caching Proxy",
+      "kicker": "HTTP INFRASTRUCTURE · v3.0.0",
+      "link": "https://github.com/Munashe-Njanji/caching-proxy",
+      "summary": "An asynchronous HTTP caching reverse proxy that follows RFC 9111: freshness and revalidation, invalidation on writes, request coalescing, byte-bounded LRU and streamed bodies, with a shared-cache design that never stores private responses.",
+      "proves": "Systems programming, HTTP semantics, performance and observability",
+      "facts": [
+        [
+          "2.4 ms",
+          "median cache hit, against 52 ms at the origin"
+        ],
+        [
+          "1 of 100",
+          "concurrent misses reach the origin"
+        ],
+        [
+          "340+",
+          "unit and end-to-end tests"
+        ]
+      ],
+      "stack": [
+        "Python",
+        "aiohttp",
+        "mypy strict",
+        "Prometheus",
+        "Grafana",
+        "OpenTelemetry",
+        "Docker"
+      ]
+    },
+    {
+      "slug": "iso27001",
+      "name": "ISO/IEC 27001 in SimpleRisk",
+      "kicker": "SECURITY GRC · WORKED EXERCISE",
+      "link": "https://github.com/Munashe-Njanji/iso27001-simplerisk-examples",
+      "summary": "All 93 Annex A controls of ISO/IEC 27001:2022, each traced from the standard to a risk, a mitigation plan, a compliance test and dated evidence in SimpleRisk Core, around a fictional school. Not a certification or a real audit.",
+      "proves": "Governance, risk management and control evidence, end to end",
+      "facts": [
+        [
+          "93",
+          "Annex A controls worked"
+        ],
+        [
+          "4–10",
+          "ISMS clauses documented"
+        ],
+        [
+          "13",
+          "Word and Excel toolkit sections"
+        ]
+      ],
+      "stack": [
+        "ISO/IEC 27001:2022",
+        "SimpleRisk",
+        "Risk register",
+        "SoA",
+        "Python"
+      ]
+    },
+    {
+      "slug": "curvature",
+      "name": "Curvature Explorer",
+      "kicker": "INTERACTIVE COMPUTING",
+      "link": "https://github.com/Munashe-Njanji/Curvature-Explorer",
+      "summary": "Interactive calculus on an HTML5 canvas: preset functions across six families, live tangents and normals, curvature circles, derivatives side by side, shaded integrals and up to three functions compared at once.",
+      "proves": "Mathematical computing and framework-free front-end engineering",
+      "facts": [
+        [
+          "35+",
+          "preset functions"
+        ],
+        [
+          "3",
+          "functions compared at once"
+        ],
+        [
+          "6",
+          "function families"
+        ]
+      ],
+      "stack": [
+        "JavaScript",
+        "HTML5 Canvas",
+        "CSS"
+      ]
+    }
+  ],
+  "in_development": [
+    {
+      "name": "JARVOS",
+      "kicker": "AI ENGINEERING PLATFORM",
+      "summary": "An AI gateway that treats every model call as something to secure, route and observe. Not a chatbot.",
+      "building": [
+        "Tenant isolation, RBAC and prompt-injection screening",
+        "PII masking, a model router and separate caches",
+        "RAG, secured MCP tools and an evaluation harness"
+      ],
+      "stack": [
+        "FastAPI",
+        "PostgreSQL",
+        "pgvector",
+        "Redis",
+        "OpenTelemetry"
+      ],
+      "status": "Seven-phase roadmap · first phase: a secured, observable gateway"
+    },
+    {
+      "name": "Universe",
+      "kicker": "PROFESSIONAL GROWTH PLATFORM",
+      "summary": "A logbook and competency platform for students on attachment and working professionals.",
+      "building": [
+        "Logbooks with evidence against a competency framework",
+        "A modular monolith with clear domain boundaries",
+        "Server-rendered pages with background jobs"
+      ],
+      "stack": [
+        "FastAPI",
+        "SQLAlchemy 2",
+        "HTMX",
+        "Celery",
+        "Docker"
+      ],
+      "status": "Built from a full technical spec · web first, AI later"
+    }
+  ],
+  "hidden_projects": [
+    {
+      "name": "Wall Rush",
+      "note": "Real-time wall-placing strategy game at the edge (Cloudflare Workers, Durable Objects, D1)"
+    },
+    {
+      "name": "NEON DECKS",
+      "note": "Two-deck DJ app for phones (React Native, Expo)"
     }
   ]
 }

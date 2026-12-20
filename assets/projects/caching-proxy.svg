@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="252" viewBox="0 0 1000 252" role="img" aria-labelledby="t d">
+  <title id="t">Caching Proxy</title>
+  <desc id="d">An asynchronous HTTP caching reverse proxy that follows RFC 9111: freshness and revalidation, invalidation on writes, request coalescing, byte-bounded LRU and streamed bodies, with a shared-cache design that never stores private responses. What it proves: Systems programming, HTTP semantics, performance and observability. 2.4 ms median cache hit, against 52 ms at the origin. 1 of 100 concurrent misses reach the origin. 340+ unit and end-to-end tests.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbf6ee"/>
+      <stop offset="1" stop-color="#f3ebdd"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#cdbfa6" fill-opacity="0.55"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1000" height="252" rx="18"/></clipPath></defs>
+  <style>
+    .eyebrow { font: 700 10px 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; letter-spacing: 2px; fill: #85600f; }
+    .num { font: 700 11px ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; fill: #85600f; letter-spacing: 1px; }
+    .title { font: 700 25px Georgia, 'Times New Roman', Times, serif; fill: #14213d; }
+    .body { font: 400 13px 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; fill: #3b4a6b; }
+    .label { font: 700 9.5px 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; letter-spacing: 1.8px; fill: #7a1f2b; }
+    .proves { font: 600 13px Georgia, 'Times New Roman', Times, serif; fill: #14213d; font-style: italic; }
+    .big { font: 700 24px Georgia, 'Times New Roman', Times, serif; fill: #7a1f2b; }
+    .bigl { font: 400 11.5px 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; fill: #5c6070; }
+    .chip { font: 600 10.5px ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; fill: #14213d; }
+    .link { font: 700 11px 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; letter-spacing: .6px; fill: #7a1f2b; }
+    .item { font: 400 12.5px 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; fill: #3b4a6b; }
+    .status { font: 600 11px 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; fill: #85600f; }</style>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="252" fill="url(#paper)"/>
+    <rect x="0" y="0" width="5" height="252" fill="#7a1f2b"/>
+  </g>
+  <rect x="0.5" y="0.5" width="999" height="251" rx="18" fill="none" stroke="#cdbfa6"/>
+  <text class="num" x="44" y="36">01</text>
+  <text class="eyebrow" x="72" y="36">HTTP INFRASTRUCTURE · v3.0.0</text>
+  <text class="title" x="44" y="72">Caching Proxy</text>
+  <text class="body" x="44" y="100">An asynchronous HTTP caching reverse proxy that follows RFC 9111: freshness and</text><text class="body" x="44" y="119">revalidation, invalidation on writes, request coalescing, byte-bounded LRU and streamed</text><text class="body" x="44" y="138">bodies, with a shared-cache design that never stores private responses.</text>
+  <text class="label" x="44" y="170">WHAT IT PROVES</text>
+  <text class="proves" x="44" y="190">Systems programming, HTTP semantics, performance and observability</text>
+  <rect x="44.0" y="212" width="57.6" height="20" rx="10" fill="#f3ebdd" stroke="#cdbfa6"/><text class="chip" x="72.8" y="226" text-anchor="middle">Python</text>
+  <rect x="108.6" y="212" width="64.2" height="20" rx="10" fill="#f3ebdd" stroke="#cdbfa6"/><text class="chip" x="140.7" y="226" text-anchor="middle">aiohttp</text>
+  <rect x="179.8" y="212" width="90.6" height="20" rx="10" fill="#f3ebdd" stroke="#cdbfa6"/><text class="chip" x="225.1" y="226" text-anchor="middle">mypy strict</text>
+  <rect x="277.4" y="212" width="84.0" height="20" rx="10" fill="#f3ebdd" stroke="#cdbfa6"/><text class="chip" x="319.4" y="226" text-anchor="middle">Prometheus</text>
+  <rect x="368.4" y="212" width="64.2" height="20" rx="10" fill="#f3ebdd" stroke="#cdbfa6"/><text class="chip" x="400.5" y="226" text-anchor="middle">Grafana</text>
+  <rect x="439.6" y="212" width="103.8" height="20" rx="10" fill="#f3ebdd" stroke="#cdbfa6"/><text class="chip" x="491.5" y="226" text-anchor="middle">OpenTelemetry</text>
+  <rect x="550.4" y="212" width="57.6" height="20" rx="10" fill="#f3ebdd" stroke="#cdbfa6"/><text class="chip" x="579.2" y="226" text-anchor="middle">Docker</text>
+  <line x1="672" y1="28" x2="672" y2="224" stroke="#cdbfa6"/>
+  <text class="big" x="700" y="76">2.4 ms</text><text class="bigl" x="700" y="94">median cache hit, against 52 ms at the origin</text><text class="big" x="700" y="130">1 of 100</text><text class="bigl" x="700" y="148">concurrent misses reach the origin</text><text class="big" x="700" y="184">340+</text><text class="bigl" x="700" y="202">unit and end-to-end tests</text>
+  <text class="link" x="968" y="36" text-anchor="end">VIEW REPOSITORY ↗</text>
+</svg>

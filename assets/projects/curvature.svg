@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="252" viewBox="0 0 1000 252" role="img" aria-labelledby="t d">
+  <title id="t">Curvature Explorer</title>
+  <desc id="d">Interactive calculus on an HTML5 canvas: preset functions across six families, live tangents and normals, curvature circles, derivatives side by side, shaded integrals and up to three functions compared at once. What it proves: Mathematical computing and framework-free front-end engineering. 35+ preset functions. 3 functions compared at once. 6 function families.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbf6ee"/>
+      <stop offset="1" stop-color="#f3ebdd"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#cdbfa6" fill-opacity="0.55"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1000" height="252" rx="18"/></clipPath></defs>
+  <style>
+    .eyebrow { font: 700 10px 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; letter-spacing: 2px; fill: #85600f; }
+    .num { font: 700 11px ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; fill: #85600f; letter-spacing: 1px; }
+    .title { font: 700 25px Georgia, 'Times New Roman', Times, serif; fill: #14213d; }
+    .body { font: 400 13px 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; fill: #3b4a6b; }
+    .label { font: 700 9.5px 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; letter-spacing: 1.8px; fill: #7a1f2b; }
+    .proves { font: 600 13px Georgia, 'Times New Roman', Times, serif; fill: #14213d; font-style: italic; }
+    .big { font: 700 24px Georgia, 'Times New Roman', Times, serif; fill: #7a1f2b; }
+    .bigl { font: 400 11.5px 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; fill: #5c6070; }
+    .chip { font: 600 10.5px ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; fill: #14213d; }
+    .link { font: 700 11px 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; letter-spacing: .6px; fill: #7a1f2b; }
+    .item { font: 400 12.5px 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; fill: #3b4a6b; }
+    .status { font: 600 11px 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; fill: #85600f; }</style>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="252" fill="url(#paper)"/>
+    <rect x="0" y="0" width="5" height="252" fill="#14213d"/>
+  </g>
+  <rect x="0.5" y="0.5" width="999" height="251" rx="18" fill="none" stroke="#cdbfa6"/>
+  <text class="num" x="44" y="36">03</text>
+  <text class="eyebrow" x="72" y="36">INTERACTIVE COMPUTING</text>
+  <text class="title" x="44" y="72">Curvature Explorer</text>
+  <text class="body" x="44" y="100">Interactive calculus on an HTML5 canvas: preset functions across six families, live</text><text class="body" x="44" y="119">tangents and normals, curvature circles, derivatives side by side, shaded integrals and up</text><text class="body" x="44" y="138">to three functions compared at once.</text>
+  <text class="label" x="44" y="170">WHAT IT PROVES</text>
+  <text class="proves" x="44" y="190">Mathematical computing and framework-free front-end engineering</text>
+  <rect x="44.0" y="212" width="84.0" height="20" rx="10" fill="#f3ebdd" stroke="#cdbfa6"/><text class="chip" x="86.0" y="226" text-anchor="middle">JavaScript</text>
+  <rect x="135.0" y="212" width="97.2" height="20" rx="10" fill="#f3ebdd" stroke="#cdbfa6"/><text class="chip" x="183.6" y="226" text-anchor="middle">HTML5 Canvas</text>
+  <rect x="239.2" y="212" width="37.8" height="20" rx="10" fill="#f3ebdd" stroke="#cdbfa6"/><text class="chip" x="258.1" y="226" text-anchor="middle">CSS</text>
+  <line x1="672" y1="28" x2="672" y2="224" stroke="#cdbfa6"/>
+  <text class="big" x="700" y="76">35+</text><text class="bigl" x="700" y="94">preset functions</text><text class="big" x="700" y="130">3</text><text class="bigl" x="700" y="148">functions compared at once</text><text class="big" x="700" y="184">6</text><text class="bigl" x="700" y="202">function families</text>
+  <text class="link" x="968" y="36" text-anchor="end">VIEW REPOSITORY ↗</text>
+</svg>

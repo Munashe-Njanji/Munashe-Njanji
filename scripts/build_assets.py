@@ -6,7 +6,8 @@ Reads assets/data/profile.json and writes:
   assets/divider.svg       the thin rule between sections
   (assets/capabilities.svg is hand-made: edit it directly.
    disciplines() is kept but no longer used by the README.)
-  assets/cards/*.svg       one card per project (hidden entries are skipped)
+  assets/projects/*.svg    one panel per featured public project
+  assets/in-development.svg  projects not on GitHub yet
 
 Standard library only. Run from anywhere:  python3 scripts/build_assets.py
 """
@@ -222,75 +223,116 @@ def disciplines(items: list[dict]) -> str:
 """
 
 
-# --------------------------------------------------------------------------- cards
-def chip_row(stack: list[str], y: int, x0: int, max_x: int) -> str:
+# --------------------------------------------------------------------------- shared bits
+def chips(stack: list[str], y: float, x0: float, max_x: float, cls: str = "chip") -> str:
     out, cx = [], x0
     for item in stack:
-        cw = int(len(item) * 6.9 + 20)
+        cw = len(item) * 6.6 + 18
         if cx + cw > max_x:
             break
         out.append(
-            f'<rect x="{cx}" y="{y - 15}" width="{cw}" height="22" rx="11" fill="{PAPER}" stroke="{RULE}"/>'
-            f'<text class="chip" x="{cx + cw / 2}" y="{y}" text-anchor="middle">{x(item)}</text>'
+            f'<rect x="{cx:.1f}" y="{y - 14}" width="{cw:.1f}" height="20" rx="10" fill="{PAPER}" stroke="{RULE}"/>'
+            f'<text class="{cls}" x="{cx + cw / 2:.1f}" y="{y}" text-anchor="middle">{x(item)}</text>'
         )
-        cx += cw + 8
+        cx += cw + 7
     return "\n  ".join(out)
 
 
-def card(p: dict) -> str:
-    w, h = 440, 236
-    kind = KIND[p["kind"]]
-    wrapped = textwrap.wrap(p["summary"], 54)
-    lines = wrapped[:4]
-    if len(wrapped) > 4:
-        lines[-1] = lines[-1].rstrip(".,; ") + "…"
-    body = "\n  ".join(
-        f'<text class="body" x="28" y="{108 + i * 20}">{x(line)}</text>' for i, line in enumerate(lines)
+PANEL_STYLE = f"""
+    .eyebrow {{ font: 700 10px {SANS}; letter-spacing: 2px; fill: {GOLD}; }}
+    .num {{ font: 700 11px {MONO}; fill: {GOLD}; letter-spacing: 1px; }}
+    .title {{ font: 700 25px {SERIF}; fill: {INK}; }}
+    .body {{ font: 400 13px {SANS}; fill: {INK_SOFT}; }}
+    .label {{ font: 700 9.5px {SANS}; letter-spacing: 1.8px; fill: {BURGUNDY}; }}
+    .proves {{ font: 600 13px {SERIF}; fill: {INK}; font-style: italic; }}
+    .big {{ font: 700 24px {SERIF}; fill: {BURGUNDY}; }}
+    .bigl {{ font: 400 11.5px {SANS}; fill: {MUTED}; }}
+    .chip {{ font: 600 10.5px {MONO}; fill: {INK}; }}
+    .link {{ font: 700 11px {SANS}; letter-spacing: .6px; fill: {BURGUNDY}; }}
+    .item {{ font: 400 12.5px {SANS}; fill: {INK_SOFT}; }}
+    .status {{ font: 600 11px {SANS}; fill: {GOLD}; }}"""
+
+
+# --------------------------------------------------------------------------- featured project panel
+def project_panel(p: dict, n: int) -> str:
+    w, h = 1000, 252
+    lines = textwrap.wrap(p["summary"], 90)[:3]
+    body = "".join(f'<text class="body" x="44" y="{100 + i * 19}">{x(t)}</text>' for i, t in enumerate(lines))
+    fx = 700
+    facts = "".join(
+        f'<text class="big" x="{fx}" y="{76 + i * 54}">{x(v)}</text>'
+        f'<text class="bigl" x="{fx}" y="{94 + i * 54}">{x(lab)}</text>'
+        for i, (v, lab) in enumerate(p["facts"][:3])
     )
-    dashed = ' stroke-dasharray="6 5"' if p["kind"] == "local" else ""
-    arrow = f'<text class="arrow" x="{w - 26}" y="74" text-anchor="end">↗</text>' if p.get("link") else ""
-    label = kind["label"]
-    label_w = len(label) * 8.4 + 8
-    metric = p.get("metric", "")
-    kicker = "· " + p["kicker"].upper()
-    room = (w - 26 - len(metric) * 7.4 - 14) - (44 + label_w)
-    max_chars = int(room // 8.0)
-    if len(kicker) > max_chars:
-        kicker = kicker[: max(0, max_chars - 1)].rstrip() + "…"
-    title_size = 25 if len(p["name"]) <= 20 else 21
+    accent = [BURGUNDY, GOLD_BRIGHT, INK][n % 3]
     return f"""
 <svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="t d">
   <title id="t">{x(p["name"])}</title>
-  <desc id="d">{x(p["summary"])}</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="{PAPER_RAISED}"/>
-      <stop offset="1" stop-color="{PAPER}"/>
-    </linearGradient>
-    <clipPath id="c"><rect width="{w}" height="{h}" rx="16"/></clipPath>
-  </defs>
-  <style>
-    .kind {{ font: 700 11px {MONO}; letter-spacing: 1.6px; fill: {kind["colour"]}; }}
-    .kicker {{ font: 600 11px {MONO}; letter-spacing: 1.4px; fill: {MUTED}; }}
-    .metric {{ font: 700 12px {MONO}; fill: {GOLD}; }}
-    .title {{ font: 700 {title_size}px {SERIF}; fill: {INK}; }}
-    .body {{ font: 400 13.5px {SANS}; fill: {INK_SOFT}; }}
-    .chip {{ font: 600 11px {MONO}; fill: {INK}; }}
-    .arrow {{ font: 700 20px {SANS}; fill: {BURGUNDY}; }}
-  </style>
-  <g clip-path="url(#c)">
-    <rect width="{w}" height="{h}" fill="url(#bg)"/>
-    <rect width="4" height="{h}" fill="{kind["colour"]}"/>
+  <desc id="d">{x(p["summary"] + " What it proves: " + p["proves"] + ". " + " ".join(v + " " + lab + "." for v, lab in p["facts"]))}</desc>
+  <defs>{paper_defs(w, h, 18)}</defs>
+  <style>{PANEL_STYLE}</style>
+  <g clip-path="url(#frame)">
+    <rect width="{w}" height="{h}" fill="url(#paper)"/>
+    <rect x="0" y="0" width="5" height="{h}" fill="{accent}"/>
   </g>
-  <rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" rx="16" fill="none" stroke="{RULE}"{dashed}/>
-  <circle cx="34" cy="37" r="4" fill="{kind["colour"]}"/>
-  <text class="kind" x="44" y="41">{label}</text>
-  <text class="kicker" x="{44 + label_w}" y="41">{x(kicker)}</text>
-  <text class="metric" x="{w - 26}" y="41" text-anchor="end">{x(metric)}</text>
-  <text class="title" x="28" y="76">{x(p["name"])}</text>
-  {arrow}
+  <rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" rx="18" fill="none" stroke="{RULE}"/>
+  <text class="num" x="44" y="36">0{n + 1}</text>
+  <text class="eyebrow" x="72" y="36">{x(p["kicker"])}</text>
+  <text class="title" x="44" y="72">{x(p["name"])}</text>
   {body}
-  {chip_row(p["stack"], 212, 28, w - 24)}
+  <text class="label" x="44" y="170">WHAT IT PROVES</text>
+  <text class="proves" x="44" y="190">{x(p["proves"])}</text>
+  {chips(p["stack"], 226, 44, 650)}
+  <line x1="672" y1="28" x2="672" y2="{h - 28}" stroke="{RULE}"/>
+  {facts}
+  <text class="link" x="{w - 32}" y="36" text-anchor="end">VIEW REPOSITORY ↗</text>
+</svg>
+"""
+
+
+# --------------------------------------------------------------------------- in-development panel
+def dev_panel(items: list[dict]) -> str:
+    w = 1000
+    col_w = (w - 80 - 20) / 2
+    h = 384
+    cols = []
+    for i, p in enumerate(items[:2]):
+        cx = 40 + i * (col_w + 20)
+        lines = textwrap.wrap(p["summary"], 62)[:2]
+        body = "".join(f'<text class="body" x="{cx + 24}" y="{162 + j * 18}">{x(t)}</text>' for j, t in enumerate(lines))
+        built = "".join(
+            f'<circle cx="{cx + 28}" cy="{232 + j * 21}" r="2.5" fill="{BURGUNDY}"/>'
+            f'<text class="item" x="{cx + 38}" y="{236 + j * 21}">{x(t)}</text>'
+            for j, t in enumerate(p["building"][:3])
+        )
+        cols.append(f"""
+  <g>
+    <rect x="{cx}" y="78" width="{col_w}" height="{h - 102}" rx="14" fill="{PAPER_RAISED}" stroke="{RULE}" stroke-dasharray="6 5"/>
+    <circle cx="{cx + 28}" cy="101" r="4" fill="{BURGUNDY}"/>
+    <text class="eyebrow" x="{cx + 40}" y="105">{x(p["kicker"])}</text>
+    <text class="title" x="{cx + 24}" y="134">{x(p["name"])}</text>
+    {body}
+    <text class="label" x="{cx + 24}" y="214">WHAT I'M BUILDING</text>
+    {built}
+    {chips(p["stack"], 318, cx + 24, cx + col_w - 16)}
+    <text class="status" x="{cx + 24}" y="{h - 34}">{x(p["status"])}</text>
+  </g>""")
+    return f"""
+<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="t d">
+  <title id="t">In development</title>
+  <desc id="d">{x(" ".join(p["name"] + ": " + p["summary"] + " Building: " + "; ".join(p["building"]) + ". " + p["status"] + "." for p in items))}</desc>
+  <defs>{paper_defs(w, h, 18)}</defs>
+  <style>{PANEL_STYLE}
+    .h1 {{ font: 700 24px {SERIF}; fill: {INK}; }}
+    .sub {{ font: 400 13px {SANS}; fill: {MUTED}; }}</style>
+  <g clip-path="url(#frame)">
+    <rect width="{w}" height="{h}" fill="url(#paper)"/>
+    <rect width="{w}" height="4" fill="{BURGUNDY}"/>
+  </g>
+  <rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" rx="18" fill="none" stroke="{RULE}"/>
+  <text class="eyebrow" x="40" y="34">IN DEVELOPMENT · NOT ON GITHUB YET</text>
+  <text class="h1" x="40" y="62">On the workbench</text>
+  {"".join(cols)}
 </svg>
 """
 
@@ -299,9 +341,9 @@ def main() -> None:
     data = json.loads((ASSETS / "data" / "profile.json").read_text(encoding="utf-8"))
     write(ASSETS / "header.svg", header())
     write(ASSETS / "divider.svg", divider())
-    for p in data["projects"]:
-        if not p.get("hidden"):
-            write(ASSETS / "cards" / f"{p['slug']}.svg", card(p))
+    for i, p in enumerate(data["featured"]):
+        write(ASSETS / "projects" / f"{p['slug']}.svg", project_panel(p, i))
+    write(ASSETS / "in-development.svg", dev_panel(data["in_development"]))
 
 
 if __name__ == "__main__":

@@ -40,35 +40,26 @@ Some of this work is confidential. This profile shows independent engineering an
 ## Selected engineering work
 
 <p align="center">
-  <a href="https://github.com/Munashe-Njanji/caching-proxy"><img src="assets/cards/caching-proxy.svg" alt="Caching Proxy: HTTP infrastructure, performance and observability" width="49%"></a>
-  <a href="https://github.com/Munashe-Njanji/iso27001-simplerisk-examples"><img src="assets/cards/iso27001.svg" alt="ISO/IEC 27001 in SimpleRisk: security GRC exercise" width="49%"></a>
-  <a href="https://github.com/Munashe-Njanji/Curvature-Explorer"><img src="assets/cards/curvature.svg" alt="Curvature Explorer: interactive computing" width="49%"></a>
+  <a href="https://github.com/Munashe-Njanji/caching-proxy"><img src="assets/projects/caching-proxy.svg" alt="Caching Proxy: an RFC 9111 caching reverse proxy. Proves systems programming, HTTP semantics, performance and observability. Median cache hit 2.4 ms against 52 ms at the origin; 1 of 100 concurrent misses reaches the origin; 340+ tests." width="100%"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Munashe-Njanji/iso27001-simplerisk-examples"><img src="assets/projects/iso27001.svg" alt="ISO/IEC 27001 in SimpleRisk: a worked GRC exercise covering all 93 Annex A controls, ISMS clauses 4 to 10 and a Word and Excel toolkit, on a fictional school." width="100%"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Munashe-Njanji/Curvature-Explorer"><img src="assets/projects/curvature.svg" alt="Curvature Explorer: interactive calculus on an HTML5 canvas with 35+ preset functions, up to three compared at once." width="100%"></a>
 </p>
 
-| Project | What it shows |
-| --- | --- |
-| [Caching Proxy](https://github.com/Munashe-Njanji/caching-proxy) | Systems programming, HTTP semantics, performance and observability. The benchmark, with its method and caveats, is in [docs/benchmarks.md](https://github.com/Munashe-Njanji/caching-proxy/blob/master/docs/benchmarks.md). |
-| [ISO/IEC 27001 in SimpleRisk](https://github.com/Munashe-Njanji/iso27001-simplerisk-examples) | Governance, risk and control evidence. A worked exercise on a fictional school, not a certification or a real audit. |
-| [Curvature Explorer](https://github.com/Munashe-Njanji/Curvature-Explorer) | Interactive computing, canvas rendering and educational software. |
-
-## In development
-
-Being built right now and not on GitHub yet.
-
-<!--
-  To add a project:
-  1. Copy the "template" entry in assets/data/profile.json, fill it in and set "hidden" to false
-     (kind "local" while it's in development, "public" with a "link" once it's on GitHub).
-     Wall Rush and NEON DECKS are in there too, hidden: set "hidden" to false to show them again.
-  2. Run:  python3 scripts/build_assets.py
-  3. Copy one of the <img> lines below and change the file name to your new slug.
-     Wrap it in <a href="..."> ... </a> once it has a link, and move it up to Selected engineering work.
--->
+<sub>Benchmark method and caveats: <a href="https://github.com/Munashe-Njanji/caching-proxy/blob/master/docs/benchmarks.md">caching-proxy/docs/benchmarks.md</a>. The ISO/IEC 27001 project is a practice exercise, not a certification or a real audit.</sub>
 
 <p align="center">
-  <img src="assets/cards/jarvos.svg" alt="JARVOS: AI engineering, in development" width="49%">
-  <img src="assets/cards/universe.svg" alt="Universe: professional growth, in development" width="49%">
+  <img src="assets/in-development.svg" alt="On the workbench, not on GitHub yet. JARVOS: an AI gateway that secures, routes and observes model calls. Universe: a logbook and competency platform for students on attachment and professionals." width="100%">
 </p>
+
+<!--
+  To change these panels, edit assets/data/profile.json ("featured" and "in_development")
+  and run:  python3 scripts/build_assets.py
+  Wall Rush and NEON DECKS are listed under "hidden_projects" there.
+-->
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
