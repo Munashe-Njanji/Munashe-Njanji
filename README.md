@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Database_Engineer-Remote-7A1F2B?style=flat-square&labelColor=14213D" alt="Database Engineer, remote">
-  <img src="https://img.shields.io/badge/ICT_Support-Level_3-7A1F2B?style=flat-square&labelColor=14213D" alt="ICT Support, Level 3">
-  <img src="https://img.shields.io/badge/Freelance-Open_for_projects-85600F?style=flat-square&labelColor=14213D" alt="Freelance, open for projects">
-  <img src="https://img.shields.io/badge/Based_in-Masvingo%2C_Zimbabwe-85600F?style=flat-square&labelColor=14213D" alt="Based in Masvingo, Zimbabwe">
+  <img src="https://img.shields.io/badge/Database_Engineer-Remote-7A1F2B?style=flat-square&labelColor=EDE3D1" alt="Database Engineer, remote">
+  <img src="https://img.shields.io/badge/ICT_Support-Level_3-7A1F2B?style=flat-square&labelColor=EDE3D1" alt="ICT Support, Level 3">
+  <img src="https://img.shields.io/badge/Freelance-Open_for_projects-85600F?style=flat-square&labelColor=EDE3D1" alt="Freelance, open for projects">
+  <img src="https://img.shields.io/badge/Based_in-Masvingo%2C_Zimbabwe-85600F?style=flat-square&labelColor=EDE3D1" alt="Based in Masvingo, Zimbabwe">
 </p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
@@ -91,8 +91,8 @@ Part of what I'm building right now, not pushed to GitHub yet. Watch this space,
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/ISO%2FIEC_27001-2022-14213D?style=for-the-badge&labelColor=F3EBDD" alt="ISO/IEC 27001:2022">
-  <img src="https://img.shields.io/badge/ISO%2FIEC_42001-2023-14213D?style=for-the-badge&labelColor=F3EBDD" alt="ISO/IEC 42001:2023">
+  <img src="https://img.shields.io/badge/ISO%2FIEC_27001-2022-7A1F2B?style=for-the-badge&labelColor=F3EBDD" alt="ISO/IEC 27001:2022">
+  <img src="https://img.shields.io/badge/ISO%2FIEC_42001-2023-85600F?style=for-the-badge&labelColor=F3EBDD" alt="ISO/IEC 42001:2023">
   <img src="https://img.shields.io/badge/SimpleRisk-GRC-7A1F2B?style=for-the-badge&labelColor=F3EBDD" alt="SimpleRisk GRC">
   <img src="https://img.shields.io/badge/pandas_·_NumPy_·_R-Data_analysis-85600F?style=for-the-badge&labelColor=F3EBDD" alt="Data analysis with pandas, NumPy and R">
 </p>
